@@ -51,12 +51,12 @@ public class Constants {
 
     public static void identifyUser(FirebaseUser user, Context context) {
         if (user.getEmail() != null) {
-            if (user.getEmail().equals("devdeveloper66@gmail.com") || user.getEmail().equals("theashishgavade@gmail.com") || user.getEmail().equals("skhedekar431@gmail.com")) {
+            if (user.getEmail().equals("rohitkhamkar012@gmail.com") || user.getEmail().equals("surajtimune08@gmail.com") || user.getEmail().equals("skhedekar431@gmail.com")) {
                 //Manufacture user
                 Intent manufacturerIntent = new Intent(context, UserProfileActivity.class);
                 manufacturerIntent.putExtra("manufacturerUser", "manufacturer");
                 context.startActivity(manufacturerIntent);
-            } else if (user.getEmail().equals("nap.napster08@gmail.com") || user.getEmail().equals("devenpadhye.dp@gmail.com") || user.getEmail().equals("ashugavade57@gmail.com") || user.getEmail().equals("rohitg2801@gmail.com")) {
+            } else if (user.getEmail().equals("sanchitshitole4@gmail.com") || user.getEmail().equals("kalerohan384@gmail.com") || user.getEmail().equals("ashugavade57@gmail.com") || user.getEmail().equals("rohitg2801@gmail.com")) {
                 //transport user
                 Intent transportIntent = new Intent(context, UserProfileActivity.class);
                 transportIntent.putExtra("transportUser", "transport");
@@ -120,7 +120,7 @@ public class Constants {
     public static void adminEmailContact(Context context) {
         Intent emailIntent = new Intent(Intent.ACTION_SENDTO);
         emailIntent.setData(Uri.parse("mailto:"));
-        emailIntent.putExtra(Intent.EXTRA_EMAIL, new String[]{"agroworldapp@gmail.com", "theashishgavade@gmail.com"});
+        emailIntent.putExtra(Intent.EXTRA_EMAIL, new String[]{"rohitkhamkar012@gmail.com", "surajtimune08@gmail.com"});
         emailIntent.putExtra(Intent.EXTRA_SUBJECT, "Enter your subject here..");
         context.startActivity(Intent.createChooser(emailIntent, "Email via..."));
     }
